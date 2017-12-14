@@ -6,6 +6,6 @@ Adrián
 
 Andrea
 
-    **Qué hice ayer? **  
-    **Qué voy a hacer hoy?** 
-    **Qué problema me puedo encontrar?** 
+    **Qué hice ayer? **  Cambios BBDD, cambio login, consultas pendientes y realizadas
+    **Qué voy a hacer hoy?** registro de usuarios
+    **Qué problema me puedo encontrar?** no testeo del cambio
