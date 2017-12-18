@@ -6,6 +6,6 @@ Adrián
 
 Andrea
 
-    **Qué hice ayer? **  
-    **Qué voy a hacer hoy?** 
-    **Qué problema me puedo encontrar?**
+    **Qué hice ayer? **  acabar registro usuarios
+    **Qué voy a hacer hoy?**  HTML/CSS Responsive
+    **Qué problema me puedo encontrar?** Que no se vea bien en un chrome
